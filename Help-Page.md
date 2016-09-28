@@ -18,7 +18,7 @@ IE 8 will show the standard error message, saying "Internet Explorer cannot disp
 
 Firefox will say "Secure Connection Failed" and show this page: 
 
-<img src=../images/getting_access_ssl_error.jpg width=600 />
+<img src=images/getting_access_ssl_error.jpg width=600 />
 
 <br>
 
@@ -35,4 +35,4 @@ IE 8 will show the standard error message, saying "Internet Explorer cannot disp
 
 Firefox will show this page: 
 
-<img src=../images/getting_access_issuer_nottrusted.jpg width=600 />
+<img src=images/getting_access_issuer_nottrusted.jpg width=600 />

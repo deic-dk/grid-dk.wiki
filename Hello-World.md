@@ -10,7 +10,7 @@ echo 'hello world!'
 
 In the <a href="https://portal.grid.dk/cgi-bin/submitjob.py"> submit job web user interface</a> it would like this.
 
-<img src=../images/simple_job_helloworld.jpg />
+<img src=images/simple_job_helloworld.jpg />
 
 Then click "submit job". 
 

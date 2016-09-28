@@ -12,18 +12,18 @@ Here we show how to import a certificate in Firefox, Chrome and Internet Explore
 
 In your Firefox window go to the "Edit" tab menu and select "Preferences". Inside the preferences panel, choose the "Advanced" tab and click "View Certificates". Here you can import a certificate by clicking "Import" and selecting your certificate file (**cert.p12**). Please note that you may have to select the "Your Certificates" tab first if the Certificate Manager opens up with another tab active.
 
-<img src=../images/import_cert_help_firefox.jpg width=400 />
+<img src=images/import_cert_help_firefox.jpg width=400 />
 
 
 ## Internet Explorer
 
 If you are using Internet Explorer 8 or later, it will use a central MS Windows certificate database to find your certificate. To install the certificate in Windows, just open the certificate file (**cert.p12**) with your file explorer. This will launch an import certificate wizard.
 
-<img src=../images/import_cert_help_ie.jpg width=400 />
+<img src=images/import_cert_help_ie.jpg width=400 />
 
 ## Chrome
 
 In your Chrome (or Chromium) window click the wrench button at the top right to open the menu and select "Preferences". Inside the preferences panel, choose the "Under the Hood" section and click "Manage Certificates". Here you can import a certificate by clicking "Import" and selecting your certificate file (**cert.p12**).
 Please note that you may have to select the "Your Certificates" tab first if the Certificate Manager opens up with another tab active.
 
-<img src=../images/import_cert_help_chrome.jpg width=400 />
+<img src=images/import_cert_help_chrome.jpg width=400 />

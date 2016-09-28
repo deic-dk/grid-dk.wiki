@@ -6,7 +6,7 @@
 
 In the field of library and information science research, it is of interest to find the number of times an academic paper has been referenced in other scientific publications. This is done by extracting the bibliographical references from a set of publications and then counting the number of times each reference occurs. Because the data set in question approximates 12 million lines of reference strings, it is too large to be executed on an average workstation. It is suited for grid computing because we can partition the workload into several jobs and execute them in parallel.
 
-<img src=../images/refmatch_refimage.jpg width=300 />
+<img src=images/refmatch_refimage.jpg width=300 />
 
 # Files of this example
 
@@ -33,7 +33,7 @@ The application is in the `levenshtein.py` [file](code_examples/refmatch/levensh
 
 At this point, we have a Levenshtein matching application which runs on a single computer. We need to turn this into a grid application. This is done by fragmenting the workload into several smaller jobs. However, we still use the same basic program. We can take advantage of a technique called blocking, which is often used in this field to reduce the large workload into smaller blocks. We thus take the original references file, sort the references and create a number of block files that each contain a subset of the references. Each job can then process its own block independently. 
 
-<img src=../images/refmatch_simple_grid_method.jpg width=400 />
+<img src=images/refmatch_simple_grid_method.jpg width=400 />
 
 ## Configuring a grid.dk job
 
@@ -50,7 +50,7 @@ Before actually running the job, we first upload the input files using the <a hr
 
 Finally, we submit the job with the [grid.dk web portal](https://portal.grid.dk/cgi-bin/submitjob.py?template_path=../job_templates/refmatch.mRSL).
 
-<img src=../images/refmatch_submitgui.png />
+<img src=images/refmatch_submitgui.png />
 
 ## Running multiple jobs
 
@@ -65,14 +65,14 @@ python grid_levenshtein.py
 
 After submitting the jobs, we can follow their progress on the grid.dk <a href="https://portal.grid.dk/cgi-bin/jobman.py">job monitor</a>. Below, the five new jobs are in "QUEUED" status, waiting for available resources.
 
-<img src=../images/refmatch_jobmon.jpg width=1000 />
+<img src=images/refmatch_jobmon.jpg width=1000 />
 
 ## Retrieving output
 
 When the job monitor shows a "FINISHED" job status, the results are available on the grid.dk server. To retrieve our output file, we can right-click and choose "Output Files":
 
-<img src=../images/refmatch_jobmon_finished.jpg width=1000 />
+<img src=images/refmatch_jobmon_finished.jpg width=1000 />
 
 This will open the directory containing the output file in the file manager. To download the file to local disk we right-click again and choose "Download":
 
-<img src=../images/refmatch_fileman.jpg width=800 />
+<img src=images/refmatch_fileman.jpg width=800 />

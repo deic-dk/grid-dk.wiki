@@ -13,11 +13,11 @@ To run an R job on grid.dk resources, we go to the <a href="https://grid.dk/cgi-
 
 ## Command, input and output files
 
-<img src=../images/simple_job_r.png />
+<img src=images/simple_job_r.png />
 
 ## Runtime environment
 
-<img src=../images/simple_job_r_RE.png />
+<img src=images/simple_job_r_RE.png />
 
 ## Submitting the job
 

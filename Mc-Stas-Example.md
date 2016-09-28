@@ -11,7 +11,7 @@ accelerated neutrons.
 The following picture illustrates parts, features and possible
 workflows of using the !McStas software.
 
-<img src=../images/mcstas-toolchain.png />
+<img src=images/mcstas-toolchain.png />
 
 Depicted on the left is an *instrument* file. It specifies the
 setup of a number of physical *components* that influence a

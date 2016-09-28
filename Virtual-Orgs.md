@@ -6,7 +6,7 @@ A virtual organization is intended for several users that work together. It prov
 
 Clicking the <a href="https://portal.grid.dk/cgi-bin/vgridadmin.py">Virtual Orgs</a> will show an overview of relevant virtual organizations for the current user.
 
-<img src=../images/VO.jpg width=900 />
+<img src=images/VO.jpg width=900 />
 
 
 ## Features
@@ -27,21 +27,21 @@ To join a virtual organization a user needs to request it. This is done in the l
 
 To create a virtual organization go to the **Create a new Virtual Organization** section. Write the name of your virtual organization and click the "Create Virtual Organization" button. The user that created it becomes an owner. 
 
-<img src=../images/create_vo.jpg width=500 />
+<img src=images/create_vo.jpg width=500 />
 
 
 ## Adminstrating a virtual organization
 
 When clicking the administrate icon accessible only by an owner, the owner page will be shown. 
 
-<img src=../images/owner_overview.jpg width=700 />
+<img src=images/owner_overview.jpg width=700 />
 
 Here new members, owners and resources can be added.
 
-<img src=../images/administrate_screen.jpg width=500 />
+<img src=images/administrate_screen.jpg width=500 />
 
 ## The virtual organization resource monitor
 
 To view the status of the resources belonging to a virtual organization, click the <a href="https://portal.grid.dk/cgi-bin/showvgridmonitor.py?vgrid_name=Generic">Private</a> link under the "Monitor" column. This opens the resource monitor page for the specified virtual organization. Here the status and specifications for each resource is shown.
 
-<img src=../images/resource_monitor_cut.jpg width=900 />
+<img src=images/resource_monitor_cut.jpg width=900 />

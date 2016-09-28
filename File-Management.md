@@ -12,10 +12,10 @@ For instance, to create a custom folder: Right-click on the destination folder i
 
 The right-click options are slightly different for files and folders. File options include "Download", which downloads the file to local disk and "Submit job". The "Submit job" option is intended for submitting .mRSL files directly. 
 
-<img src=../images/files_cut2.jpg width=700 />
+<img src=images/files_cut2.jpg width=700 />
 
 # Attaching local storage
 
 If your local system administrator is serving file with an https file server, you can attach a directory from this server as "grid_home" and manage it with the file manager of the portal. Your system administrator can take a look at [grid.dk](http://grid.dk/#2) to see how to do this.
 
-<img src=../images/grid_home.png width=700 />
+<img src=images/grid_home.png width=700 />

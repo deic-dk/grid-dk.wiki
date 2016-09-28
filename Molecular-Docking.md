@@ -14,7 +14,7 @@ The files of this example can be downloaded [here](code_examples/moldocking/mold
 
 A basic grid computing technique is to fragment our workload into several independent jobs that can be executed in parallel on the grid resources. A simple way to fragment a molecular docking procedure is to use a different ligand molecule for each job. Hereby we can dock multiple ligands to the same target molecule in parallel.
 
-<img src=../images/refmatch_simple_grid_method.jpg width=400 />
+<img src=images/refmatch_simple_grid_method.jpg width=400 />
 
 ## Docking software
 
@@ -38,11 +38,11 @@ Our grid job gathers the output files in a tar file `output.tar` after executing
 
 After uploading the input files, a virtual docking job can be submitted on the [Submit Job](https://portal.grid.dk/cgi-bin/submitjob.py?template_path=../job_templates/moldocking.mRSL) page: 
 
-<img src=../images/moldock_gridjob_cut1.png />
+<img src=images/moldock_gridjob_cut1.png />
 
 It is important to specify that we require the Molegro runtime environment to be installed on the computing resource:
 
-<img src=../images/moldock_gridjob_cut2.png />
+<img src=images/moldock_gridjob_cut2.png />
 
 ## Running multiple jobs
 
@@ -52,8 +52,8 @@ When creating a grid application we usually want to submit several jobs at a tim
 
 After submitting, we can follow the progress of the jobs on the [Job Monitor](https://portal.grid.dk/cgi-bin/jobman.py):
 
-<img src=../images/moldock_jobmon.jpg />
+<img src=images/moldock_jobmon.jpg />
 
 When a job has finished we can locate and download the output file with the [File Manager](https://portal.grid.dk/cgi-bin/fileman.py):
 
-<img src=../images/moldock_fileman.jpg />
+<img src=images/moldock_fileman.jpg />

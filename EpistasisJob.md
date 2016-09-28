@@ -16,7 +16,7 @@ Files used in this example are available [here](code_examples/epistasis/epistasi
 
 The basic concept of creating a grid application is to fragment the workload into several independent job. Each job is executed on a grid resource and afterwards the results are accumulated. By parallelizing execution onto several nodes we can obtain a substantial performance boost when dealing with a large computational burden. 
 
-<img src=../images/refmatch_simple_grid_method.jpg width=400 />
+<img src=images/refmatch_simple_grid_method.jpg width=400 />
 
 ## Epistasis program
 
@@ -32,11 +32,11 @@ For this to run, Python and R must be installed.
 
 To run a single epistasis job on grid.dk, you must first upload the  python script `epistasis.py` along with the dataset file `SkizoGWA1.sav`, the .R files and a job settings file in python's pickle format to your folder on the portal. This you can do with the <a href="https://portal.grid.dk/cgi-bin/fileman.py">file manager</a>. Then, you can use the <a href="https://portal.grid.dk/cgi-bin/submitjob.py?template_path=../job_templates/epistasis.mRSL">job submission pane on the portal</a> to submit the job.
 
-<img src=../images/epistasis_gridjob_cut.png />
+<img src=images/epistasis_gridjob_cut.png />
 
 We need to specify that we want R and Python in the runtime environment.
 
-<img src=../images/epistasis_RTEcut.png />
+<img src=images/epistasis_RTEcut.png />
 
 ## Running multiple jobs
 
@@ -50,10 +50,10 @@ A MiG job description (.mrsl) file contains the information needed by the grid.d
 
 When the jobs have been submitted, we can use the grid.dk <a href="https://portal.grid.dk/cgi-bin/jobman.py">Job Monitor</a> to follow their progress. 
 
-<img src=../images/epistasis_jobmon.jpg />
+<img src=images/epistasis_jobmon.jpg />
 
 ## Results
 
 At some point the jobs will terminate and go into the "Finished" status. Now we can use the <a href="https://portal.grid.dk/cgi-bin/fileman.py">file Manager </a> to download output file.
 
-<img src=../images/epistasis_fileman.jpg />
+<img src=images/epistasis_fileman.jpg />

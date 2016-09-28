@@ -24,13 +24,13 @@ myprog.py
 
 In the submit <a href="https://portal.grid.dk/cgi-bin/submitjob.py">job user interface</a> it would look like this.
 
-<img src=../images/simple_job_python.jpg />
+<img src=images/simple_job_python.jpg />
 
 ### Runtime Environment
 
 Since we are using python we specify that we need it as runtime environment on the resource. Choose any of the available Python versions:
 
-<img src=../images/refmatch_selectRE.jpg />
+<img src=images/refmatch_selectRE.jpg />
 
 ### Submitting the job
 

@@ -11,4 +11,4 @@ Under the SITE_USER_MENU title you can select which items to add. These include:
 
 You can also change the main language of the web interface. 
 
-<img src=../images/settings_cut1.jpg width=800 />
+<img src=images/settings_cut1.jpg width=800 />

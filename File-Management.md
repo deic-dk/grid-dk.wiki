@@ -7,7 +7,7 @@ The users home directory is found under <a href="https://portal.grid.dk/cgi-bin/
 
 For instance, to create a custom folder: Right-click on the destination folder icon (labelled "myfolder") and then select "Create Folder". To upload a file, the same right-click menu is used, but instead select "Upload File". 
 
-<img src=../images/files_cut1.jpg width=700 />
+<img src=images/files_cut1.jpg width=700 />
 
 
 The right-click options are slightly different for files and folders. File options include "Download", which downloads the file to local disk and "Submit job". The "Submit job" option is intended for submitting .mRSL files directly. 

@@ -48,7 +48,7 @@ To be sure Python is available, we should in principle specify that we need a Py
 
 Before actually running the job, we first upload the input files using the <a href="https://portal.grid.dk/cgi-bin/fileman.py">file manager</a>. 
 
-Finally, we submit the job with the [grid.dk web portal](https://portal.grid.dk/cgi-bin/submitjob.py?template_path=../job_templates/refmatch.mRSL).
+Finally, we submit the job with the [grid.dk web portal](https://portal.grid.dk/cgi-bin/submitjob.py?template_path=job_templates/refmatch.mRSL).
 
 <img src=images/refmatch_submitgui.png />
 

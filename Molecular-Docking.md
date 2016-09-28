@@ -36,7 +36,7 @@ To run a molecular docking job on a grid resource, we must first upload the inpu
 
 Our grid job gathers the output files in a tar file `output.tar` after executing the actual docking job.
 
-After uploading the input files, a virtual docking job can be submitted on the [Submit Job](https://portal.grid.dk/cgi-bin/submitjob.py?template_path=../job_templates/moldocking.mRSL) page: 
+After uploading the input files, a virtual docking job can be submitted on the [Submit Job](https://portal.grid.dk/cgi-bin/submitjob.py?template_path=job_templates/moldocking.mRSL) page: 
 
 <img src=images/moldock_gridjob_cut1.png />
 

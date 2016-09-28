@@ -30,7 +30,7 @@ For this to run, Python and R must be installed.
 
 ## Configuring a grid.dk job
 
-To run a single epistasis job on grid.dk, you must first upload the  python script `epistasis.py` along with the dataset file `SkizoGWA1.sav`, the .R files and a job settings file in python's pickle format to your folder on the portal. This you can do with the <a href="https://portal.grid.dk/cgi-bin/fileman.py">file manager</a>. Then, you can use the <a href="https://portal.grid.dk/cgi-bin/submitjob.py?template_path=../job_templates/epistasis.mRSL">job submission pane on the portal</a> to submit the job.
+To run a single epistasis job on grid.dk, you must first upload the  python script `epistasis.py` along with the dataset file `SkizoGWA1.sav`, the .R files and a job settings file in python's pickle format to your folder on the portal. This you can do with the <a href="https://portal.grid.dk/cgi-bin/fileman.py">file manager</a>. Then, you can use the <a href="https://portal.grid.dk/cgi-bin/submitjob.py?template_path=job_templates/epistasis.mRSL">job submission pane on the portal</a> to submit the job.
 
 <img src=images/epistasis_gridjob_cut.png />
 

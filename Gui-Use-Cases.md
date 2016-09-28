@@ -6,5 +6,5 @@ This section presents detailed examples of how grid.dk computing and storage res
 
 Documentation, including an introduction to GridPilot, [can be found on the GridPilot web site](http://www.gridfactory.org/documentation/#User_guides).
 
-  - [[Medical Image Feature Extraction|Feature extraction of medical images]]
+  - [[Medical Image Feature Extraction|Medical Image Feature Extraction]]
   - [[Cern Data Processing|CERN data processing]]

@@ -2,7 +2,7 @@
 
 # Introduction
 
-<img src="https://cds.cern.ch/record/1696886/files/detector-w-event-001_hi.png" width="612"/>
+<img src="images/detector-w-event-001_hi.png" width="612"/>
 
 The ATLAS detector is one of 4 very large detectors at the Large Hadron Collider at CERN, Geneva. It detects particles and radiation resulting from the collision of two protons at near light speed. The collected data is stored in data files, each of which contain a number of so-called events.
 

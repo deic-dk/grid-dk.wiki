@@ -4,7 +4,7 @@ Please add new entries at the top.
 
 # Meeting Minutes
 
- - [Staff meeting 5/10-2010](staff_meeting_minutes/Minutes Staff Meeting20101005)
+ - [Staff meeting 5/10-2010](staff_meeting_minutes/Minutes-Staff-Meeting20101005)
  *
  - [Staff meeting 1/6-2010](staff_meeting_minutes/Minutes Staff Meeting20100601)
  - [Staff meeting 11/5-2010](staff_meeting_minutes/Minutes Staff Meeting20100511)

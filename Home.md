@@ -21,15 +21,15 @@ This is the main grid.dk dashboard.
 <img src=https://github.com/deic-dk/grid-dk/wiki/images/dashboard_screenshot_edited.jpg width=800 />
 
 
-You can browse using the left-side menu and get acquainted with the portal. For further information, continue with our <a href="http://code.google.com/p/grid-dk/wiki/Documentation"> documentation </a>.
+You can browse using the left-side menu and get acquainted with the portal. For further information, continue reading this wiki.
 
 
 ## DCSC membership
 
-To access and use the DCSC sandbox resources, you should apply for membership of the DCSC virtual organization by clicking the https://portal.grid.dk/images/icons/add.png icon on the <a href="https://portal.grid.dk/cgi-bin/vgridadmin.py">virtual organizations page</a>.
+To access and use the DCSC sandbox resources, you should apply for membership of the DCSC virtual organization by clicking the "Add" icon on the <a href="https://portal.grid.dk/cgi-bin/vgridadmin.py">virtual organizations page</a>.
 
 <img src=https://github.com/deic-dk/grid-dk/wiki/images/getting_access_join_DCSC_cut.jpg width=400 />
 
 # Common problems
 
-If you encounter problems, please first have a look at the this <a href="http://code.google.com/p/grid-dk/wiki/HelpPage">help page</a>.
+If you encounter problems, please first have a look at the [help page](Help Page)</a>.

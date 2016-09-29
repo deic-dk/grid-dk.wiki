@@ -20,7 +20,7 @@ A basic grid computing technique is to fragment our workload into several indepe
 
 To do grid molecular docking on grid.dk, we first need an application that can perform molecular docking. The Molegro Virtual Docker (MVD) is such an application. It can be downloaded for most of the common operating systems(Linux, MAC, MS Windows) from <a href="http://www.molegro.com/">www.molegro.com</a>.
 
-<img src="http://www.molegro.com/images/mvdbox-small.png"><img>
+<img src="images/mvd55.png"><img>
 
 The settings and parameters of the docking procedure are included in a ".mvdscript" file that we input to the mvd docking application. A molecular docking procedure is executed with the command:
 

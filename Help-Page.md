@@ -10,11 +10,11 @@ When new users start with grid.dk some common errors may occur. We try to summar
 
 If you have not yet imported the certificate to your browser and you try to access <a href="https://grid.dk">grid.dk</a> you will get an error. 
 
-### ==Internet Explorer==
+#### Internet Explorer
 
 IE 8 will show the standard error message, saying "Internet Explorer cannot display the webpage".
 
-### ==Firefox==
+#### Firefox
 
 Firefox will say "Secure Connection Failed" and show this page: 
 
@@ -27,11 +27,11 @@ Firefox will say "Secure Connection Failed" and show this page:
 
 If you have not yet installed the grid.dk CA certificate you will get an error.
 
-### ==Internet Explorer==
+#### Internet Explorer
 
 IE 8 will show the standard error message, saying "Internet Explorer cannot display the webpage".
 
-### ==Firefox==
+#### Firefox
 
 Firefox will show this page: 
 

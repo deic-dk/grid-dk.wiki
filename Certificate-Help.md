@@ -6,7 +6,7 @@ Importing a certificate in your browser's key store means that when a website li
 
 # How to import a certificate manually
 
-Here we show how to import a certificate in Firefox, Chrome and Internet Explorer. It is assumed that you have already have a valid certificate. If not, please go to the <a href="http://code.google.com/p/grid-dk/wiki/AuthenticationAndAuthorization">getting started page</a>. 
+Here we show how to import a certificate in Firefox, Chrome and Internet Explorer. It is assumed that you have already have a valid certificate. If not, please go to the [getting started page](Home). 
 
 ## Firefox
 

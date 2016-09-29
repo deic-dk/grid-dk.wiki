@@ -18,7 +18,7 @@ Attending: Benjamin, Frederik, Jesper, Jost
 Gridpilot is a Java-based client application interfacing to different
 Grid systems, developed by Frederik. 
 
-### = Demoed functionality =
+### Demoed functionality
 
  - installer (including java runtime).
  - Credential management (test credentials built-in)
@@ -27,7 +27,7 @@ Grid systems, developed by Frederik.
   - flac to mp3
   - Blast
 
-### = Quick look at the concepts =
+### Quick look at the concepts
 
 An *application* is a program or script (called an *executable*) and
 job template together with a set of *datasets*.

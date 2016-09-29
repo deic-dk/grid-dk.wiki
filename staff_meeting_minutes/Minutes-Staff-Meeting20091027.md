@@ -1,6 +1,6 @@
 # Staff meeting 27.10.2009
 
-### = Attending: =
+### Attending:
 
 Frederik, Jonas, Jost
 

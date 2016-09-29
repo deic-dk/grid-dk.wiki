@@ -1,6 +1,6 @@
 # Staff meeting 10.11.2009
 
-### = Attending: =
+### Attending:
 
 Benjamin, Jonas, Jost
 

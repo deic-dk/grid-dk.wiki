@@ -49,7 +49,7 @@ into a spectrogram or histogram.
 In a Grid environment, installing special software such as the
 !McStas tools is often problematic. The availability of such
 software, and what exactly is provided, is captured by the
-definition of a [[Runtime Environments|Runtime Environment]].
+definition of a [Runtime Environment](Runtime Environments).
 
 For the middleware MiG used in grid.dk, runtime environments are realised 
 by means of environment variables, to be used in job scripts.

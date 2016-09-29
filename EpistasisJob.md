@@ -42,7 +42,7 @@ We need to specify that we want R and Python in the runtime environment.
 
 Single jobs are conveniently submitted from the web portal. However, to run multiple jobs, it is usually faster to use scripting. The script `grid_epistasis.py` uses the MiG API to upload input files to the server, generate a number of job description files and submit them.
 
-A MiG job description (.mrsl) file contains the information needed by the grid.dk server to run a job - the same information we typed into the web interface above. The job description file corresponding to the fields above can be seen [here](code_examples/epistasis/example.mRSL).
+A MiG job description (.mrsl) file contains the information needed by the grid.dk server to run a job - the same information we typed into the web interface above. The job description file corresponding to the fields above can be seen [here](code_examples/epistasis/epistasis_job1.mRSL).
 
 `grid_epistasis.py` sweeps over a range of values of a certain column of the data matrix. For each value it creates an input file, `job_fileN.pkl`, as well as a job description file. Since this is just an example, the sweep is only over two values.
 

@@ -5,6 +5,6 @@
 
 This section is for users that are just getting started with grid.dk. Here we show how to create some simple jobs.
 
-  - [[Hello World|Running a "hello world" job]]
-  - [[Python Job|Running a python job]]
+  - [Running a "hello world" job](Hello World)
+  - [Running a python job](Python Job)
   - [Running an R job](RJob)

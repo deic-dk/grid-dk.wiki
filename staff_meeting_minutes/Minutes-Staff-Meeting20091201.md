@@ -1,6 +1,6 @@
 # Meeting Minutes 1.12.09
 
-### = Attending =
+### Attending
 
   - Frederik
   - Jonas
@@ -17,19 +17,19 @@ Minutes by Jost
 
 ### to prepare:
 
-### = login via SSO/Confusa:  =
+### login via SSO/Confusa:
 
     - refurbishment by Frederik
     - then setup on portal.grid.dk (see below)
 
-### = Demo: using molegro =
+### Demo: using molegro
 
     - Has been a separate software accessing MiG via python bindings.
     - In the demo: preceeded by "prototyping" in the browser). Then executed from a separate tool (shell or Benjamin's app.)
     - molegro setup on benedict, sister queue (in progress, Jonas)
       (Frederik needs the molegro software as well for tests)
 
-### = Installation for the demo =
+### Installation for the demo
 
   - Resources need to be moved from standard port installation to the grid.dk branch installation. Should be possible by copying the config files. Jost
   - Ports to be switched (8443-443) Jost
